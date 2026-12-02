@@ -78,7 +78,7 @@ On screens up to 782 px (phone) frontend editing is disabled: no floating button
 
 ## Updates
 
-The plugin checks the latest release of [StarterLiveWP](https://github.com/BurOrub/StarterLiveWP) on GitHub (every 6 hours) and WordPress shows the usual update notice. To turn it off: `define( 'STARTER_LIVE_UPDATE_REPO', '' );` in `wp-config.php`. On a development copy (folder with `.git`) no notice is shown. For a private repository, define `STARTER_GITHUB_TOKEN` (read-only token).
+The plugin checks the latest release of [StarterLiveWP](https://github.com/BurOrub/StarterLiveWP) on GitHub (every 6 hours) and WordPress shows the usual update notice. On a local development copy (a folder with `.git` on a `.local`, `.test` or `localhost` site) no notice is shown, so your repository is never replaced; a live site with a `.git` folder is updated normally. To turn it off: `define( 'STARTER_LIVE_UPDATE_REPO', '' );` in `wp-config.php`. On a development copy (folder with `.git`) no notice is shown. For a private repository, define `STARTER_GITHUB_TOKEN` (read-only token).
 
 Publishing a version: raise `Version:` in `starter-live.php` (and `STARTER_LIVE_VERSION`), commit, `git tag vX.Y.Z`, `git push origin main vX.Y.Z`. The workflow in `.github/workflows/release.yml` builds `starter-live.zip` and attaches it to the release.
 
@@ -162,6 +162,6 @@ Su schermi fino a 782 px (telefono) la modifica dal frontend è disattivata: nes
 
 ### Aggiornamenti
 
-Il plugin controlla l'ultima release di [StarterLiveWP](https://github.com/BurOrub/StarterLiveWP) su GitHub (ogni 6 ore) e WordPress mostra la notifica normale di aggiornamento. Per spegnerlo: `define( 'STARTER_LIVE_UPDATE_REPO', '' );` in `wp-config.php`. Sulle copie di sviluppo (cartella con `.git`) la notifica non compare. Per un repository privato definisci `STARTER_GITHUB_TOKEN` (token di sola lettura).
+Il plugin controlla l'ultima release di [StarterLiveWP](https://github.com/BurOrub/StarterLiveWP) su GitHub (ogni 6 ore) e WordPress mostra la notifica normale di aggiornamento. Sulla copia di sviluppo in locale (cartella con `.git` su un sito `.local`, `.test` o `localhost`) la notifica non compare, per non sostituire il repository; un sito online con la cartella `.git` si aggiorna normalmente. Per spegnerlo: `define( 'STARTER_LIVE_UPDATE_REPO', '' );` in `wp-config.php`. Sulle copie di sviluppo (cartella con `.git`) la notifica non compare. Per un repository privato definisci `STARTER_GITHUB_TOKEN` (token di sola lettura).
 
 Pubblicare una versione: alza `Version:` in `starter-live.php` (e `STARTER_LIVE_VERSION`), commit, `git tag vX.Y.Z`, `git push origin main vX.Y.Z`. L'automazione in `.github/workflows/release.yml` crea `starter-live.zip` e lo allega alla release.

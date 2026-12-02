@@ -131,13 +131,27 @@ class Starter_Live_Updater {
 		return $transient;
 	}
 
+	/**
+	 * Vero per una copia di lavoro da proteggere: la cartella del plugin contiene un repository git E il sito è in locale
+	 * (indirizzo .local, .test, .localhost, localhost, 127.0.0.1, oppure ambiente "local" o "development").
+	 * Un sito online con la cartella .git (installato con "git clone") si aggiorna normalmente. Filtro: starter_live_update_is_dev_copy.
+	 */
+	public static function is_dev_copy() {
+		$has_git = is_dir( dirname( __DIR__ ) . '/.git' );
+		$host    = strtolower( (string) wp_parse_url( home_url(), PHP_URL_HOST ) );
+		$local   = (bool) preg_match( '/(^localhost$|^127\\.|\\.local$|\\.test$|\\.localhost$|\\.ddev\\.site$)/', $host )
+			|| in_array( wp_get_environment_type(), array( 'local', 'development' ), true );
+
+		return (bool) apply_filters( 'starter_live_update_is_dev_copy', $has_git && $local, $has_git, $local );
+	}
+
 	public static function check( $transient ) {
 		if ( ! is_object( $transient ) ) {
 			return $transient;
 		}
 
-		// Copia di sviluppo (c'è .git): l'aggiornamento sostituirebbe la cartella e cancellerebbe il repository.
-		if ( is_dir( dirname( __DIR__ ) . '/.git' ) ) {
+		// Copia di lavoro in locale: l'aggiornamento sostituirebbe la cartella e cancellerebbe il repository.
+		if ( self::is_dev_copy() ) {
 			return $transient;
 		}
 
