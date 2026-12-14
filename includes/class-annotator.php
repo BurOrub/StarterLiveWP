@@ -371,8 +371,9 @@ class Starter_Live_Annotator {
 			return $html;
 		}
 
-		$p  = new WP_HTML_Tag_Processor( $html );
-		$id = null;
+		$p     = new WP_HTML_Tag_Processor( $html );
+		$id    = null;
+		$found = 0;
 
 		while ( $p->next_tag() ) {
 			if ( (string) $name !== (string) $p->get_attribute( 'data-live-num' ) || null !== $p->get_attribute( 'data-live' ) ) {
@@ -385,6 +386,11 @@ class Starter_Live_Annotator {
 
 			$p->remove_attribute( 'data-live-num' );
 			$p->set_attribute( 'data-live', $id );
+			++$found;
+		}
+
+		if ( $found > 1 ) {
+			Starter_Live_Registry::update( $id, array( 'multi' => true ) ); // Lo stesso valore in più punti: cambiano insieme.
 		}
 
 		return null === $id ? $html : $p->get_updated_html();
@@ -432,6 +438,11 @@ class Starter_Live_Annotator {
 					'nullable' => ! empty( $field['allow_null'] ),
 					'value'    => $multiple ? array_values( array_map( 'strval', (array) $value ) ) : ( is_scalar( $value ) ? (string) $value : '' ),
 				);
+
+			case 'starter_icon':
+				$icon = is_string( $value ) && '' !== $value ? $value : (string) ( $field['default_value'] ?? '' );
+
+				return '' !== $icon ? $base + array( 't' => 'icon', 'allowNull' => ! empty( $field['allow_null'] ), 'value' => $icon ) : null;
 
 			case 'text':
 			case 'textarea':

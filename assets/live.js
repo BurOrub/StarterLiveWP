@@ -568,8 +568,8 @@
 		changes[id] = value;
 		applyToDom(el, f, value);
 		el.setAttribute('data-live-dirty', '');
-		// Indirizzo: lo stesso valore è scritto nel testo e nella mappa, cambiano insieme.
-		if (f.map) {
+		// Lo stesso valore è scritto in più punti (indirizzo e mappa, icona del menu dei servizi e della scheda…): cambiano insieme.
+		if (f.map || f.multi) {
 			document.querySelectorAll('[data-live="' + id + '"]').forEach(function (n, i) {
 				if (n !== el) { remember(n, id + '~' + i); applyToDom(n, f, value); n.setAttribute('data-live-dirty', ''); }
 			});
@@ -590,7 +590,7 @@
 		if (fields[id].t === 'gallery' && fields[id].max !== 1) { restoreGallery(id); delete galState[id]; markGallery(id, false); renderBar(); return; }
 		restore(el, id);
 		el.removeAttribute('data-live-dirty');
-		if (fields[id].map) {
+		if (fields[id].map || fields[id].multi) {
 			document.querySelectorAll('[data-live="' + id + '"]').forEach(function (n, i) { if (n !== el) { restore(n, id + '~' + i); n.removeAttribute('data-live-dirty'); } });
 		}
 		renderBar();
