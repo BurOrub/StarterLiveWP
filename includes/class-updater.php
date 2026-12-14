@@ -23,7 +23,7 @@ class Starter_Live_Updater {
 		add_filter( 'plugins_api', array( __CLASS__, 'info' ), 10, 3 );
 		add_filter( 'upgrader_source_selection', array( __CLASS__, 'fix_folder' ), 10, 4 );
 		add_filter( 'http_request_args', array( __CLASS__, 'authorize' ), 10, 2 );
-		add_action( 'load-update-core.php', array( __CLASS__, 'force_check' ) );
+		add_action( 'load-update-core.php', array( __CLASS__, 'force_check' ), 1 ); // Prima di wp_update_plugins() (priorità 10).
 		add_action( 'upgrader_process_complete', array( __CLASS__, 'after_upgrade' ), 10, 2 );
 	}
 
@@ -228,6 +228,7 @@ class Starter_Live_Updater {
 	public static function force_check() {
 		if ( isset( $_GET['force-check'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 			delete_transient( self::CACHE );
+			delete_site_transient( 'update_plugins' );
 		}
 	}
 
