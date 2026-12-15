@@ -108,6 +108,17 @@ class Starter_Live_Updater {
 		return $release;
 	}
 
+	/** Icona e banner del plugin (cartella assets/brand): WordPress li mostra negli aggiornamenti e nella finestra dei dettagli. */
+	public static function images( $kind ) {
+		$url = static function ( $file ) {
+			return plugins_url( 'assets/brand/' . $file, WP_PLUGIN_DIR . '/' . self::basename() );
+		};
+
+		return 'icons' === $kind
+			? array( '1x' => $url( 'icon-128x128.jpg' ), '2x' => $url( 'icon-256x256.jpg' ) )
+			: array( 'low' => $url( 'banner-772x250.jpg' ), 'high' => $url( 'banner-1544x500.jpg' ) );
+	}
+
 	/** Mette la release nell'elenco degli aggiornamenti di WordPress: notifica se è più nuova, altrimenti "aggiornato". */
 	public static function apply_release( $transient, $release, $current ) {
 		$basename = self::basename();
@@ -118,6 +129,8 @@ class Starter_Live_Updater {
 			'new_version' => $release['version'],
 			'url'         => $release['url'],
 			'package'     => $release['package'],
+			'icons'       => self::images( 'icons' ),
+			'banners'     => self::images( 'banners' ),
 		);
 
 		if ( version_compare( $release['version'], $current, '>' ) ) {
@@ -178,12 +191,14 @@ class Starter_Live_Updater {
 		}
 
 		return (object) array(
-			'name'          => 'Starter Live',
+			'name'          => 'Orub Live',
 			'slug'          => self::SLUG,
 			'version'       => $release['version'],
 			'author'        => 'Denis Burani',
 			'homepage'      => 'https://github.com/' . self::repo(),
 			'download_link' => $release['package'],
+			'icons'         => self::images( 'icons' ),
+			'banners'       => self::images( 'banners' ),
 			'sections'      => array(
 				'changelog' => '' !== $release['notes'] ? nl2br( esc_html( $release['notes'] ) ) : esc_html__( 'Vedi la pagina della release su GitHub.', 'starter-live' ),
 			),
