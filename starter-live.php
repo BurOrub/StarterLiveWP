@@ -2,10 +2,12 @@
 /**
  * Plugin Name: Orub Live
  * Description: Modifica testi, immagini, video e link direttamente dal frontend.
- * Version: 0.2.5
+ * Version: 0.2.6
+ * Plugin URI: https://github.com/BurOrub/StarterLiveWP
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author: Denis Burani
+ * Author URI: https://buranidenis.com
  * License: GPL-2.0-or-later
  * Text Domain: starter-live
  */
@@ -14,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STARTER_LIVE_VERSION', '0.2.5' );
+define( 'STARTER_LIVE_VERSION', '0.2.6' );
 define( 'STARTER_LIVE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'STARTER_LIVE_URL', plugin_dir_url( __FILE__ ) );
 

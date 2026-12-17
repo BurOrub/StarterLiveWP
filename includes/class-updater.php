@@ -101,6 +101,7 @@ class Starter_Live_Updater {
 			'package' => $package,
 			'url'     => ! empty( $data['html_url'] ) ? esc_url_raw( $data['html_url'] ) : 'https://github.com/' . $repo . '/releases',
 			'notes'   => isset( $data['body'] ) ? (string) $data['body'] : '',
+			'date'    => isset( $data['published_at'] ) ? (string) $data['published_at'] : '',
 		);
 
 		set_transient( self::CACHE, $release, 6 * HOUR_IN_SECONDS );
@@ -117,6 +118,22 @@ class Starter_Live_Updater {
 		return 'icons' === $kind
 			? array( '1x' => $url( 'icon-128x128.jpg' ), '2x' => $url( 'icon-256x256.jpg' ) )
 			: array( 'low' => $url( 'banner-772x250.jpg' ), 'high' => $url( 'banner-1544x500.jpg' ) );
+	}
+
+	/** Schede della finestra dei dettagli (plugin-info.php, accanto a questo file): in italiano se il pannello dell'utente è in italiano, altrimenti in inglese. */
+	public static function sections( $release ) {
+		$texts = include __DIR__ . '/plugin-info.php';
+		$it    = 0 === strpos( get_user_locale(), 'it' );
+		$out   = is_array( $texts ) ? $texts[ $it ? 'it' : 'en' ] : array();
+		$all   = 'https://github.com/' . self::repo() . '/releases';
+
+		$out['changelog'] = ( isset( $out['changelog'] ) ? $out['changelog'] : '' ) . sprintf(
+			'<p><a href="%1$s">%2$s</a></p>',
+			esc_url( $all ),
+			$it ? 'Tutte le versioni su GitHub &#187;' : 'All versions on GitHub &#187;'
+		);
+
+		return $out;
 	}
 
 	/** Mette la release nell'elenco degli aggiornamenti di WordPress: notifica se è più nuova, altrimenti "aggiornato". */
@@ -163,8 +180,25 @@ class Starter_Live_Updater {
 			return $transient;
 		}
 
-		// Copia di lavoro in locale: l'aggiornamento sostituirebbe la cartella e cancellerebbe il repository.
+		// Copia di lavoro in locale: l'aggiornamento sostituirebbe la cartella e cancellerebbe il repository. Il plugin risulta
+		// "aggiornato" (mai un aggiornamento da proporre), così WordPress mostra comunque "Visualizza dettagli" come per gli altri plugin.
 		if ( self::is_dev_copy() ) {
+			$basename = self::basename();
+
+			if ( isset( $transient->checked[ $basename ] ) ) {
+				unset( $transient->response[ $basename ] );
+				$transient->no_update[ $basename ] = (object) array(
+					'id'          => 'github.com/' . self::repo(),
+					'slug'        => self::SLUG,
+					'plugin'      => $basename,
+					'new_version' => (string) $transient->checked[ $basename ],
+					'url'         => 'https://github.com/' . self::repo(),
+					'package'     => '',
+					'icons'       => self::images( 'icons' ),
+					'banners'     => self::images( 'banners' ),
+				);
+			}
+
 			return $transient;
 		}
 
@@ -194,14 +228,24 @@ class Starter_Live_Updater {
 			'name'          => 'Orub Live',
 			'slug'          => self::SLUG,
 			'version'       => $release['version'],
-			'author'        => 'Denis Burani',
+			'author'        => '<a href="https://buranidenis.com">Denis Burani</a>',
+			'author_profile' => 'https://buranidenis.com',
 			'homepage'      => 'https://github.com/' . self::repo(),
+			'requires'      => '6.4',
+			'tested'        => '7.2',
+			'requires_php'  => '7.4',
+			'last_updated'  => isset( $release['date'] ) ? $release['date'] : '',
+			'contributors'  => array(
+				'buranidenis' => array(
+					'display_name' => 'Denis Burani',
+					'profile'      => 'https://buranidenis.com',
+					'avatar'       => 'https://github.com/BurOrub.png',
+				),
+			),
 			'download_link' => $release['package'],
 			'icons'         => self::images( 'icons' ),
 			'banners'       => self::images( 'banners' ),
-			'sections'      => array(
-				'changelog' => '' !== $release['notes'] ? nl2br( esc_html( $release['notes'] ) ) : esc_html__( 'Vedi la pagina della release su GitHub.', 'starter-live' ),
-			),
+			'sections'      => self::sections( $release ),
 		);
 	}
 
