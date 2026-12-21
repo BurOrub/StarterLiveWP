@@ -267,7 +267,7 @@ class Starter_Live_Saver {
 			return $result;
 		}
 
-		update_post_meta( $post_id, $name, $result['attrs']['data'][ $name ] );
+		update_post_meta( $post_id, $name, wp_slash( $result['attrs']['data'][ $name ] ) );
 		wp_update_post( array( 'ID' => $post_id ) ); // aggiorna la data di modifica (serve al controllo "pagina cambiata da qualcun altro")
 
 		return true;
@@ -341,7 +341,7 @@ class Starter_Live_Saver {
 			return new WP_Error( 'starter_live_key', __( 'Campo non modificabile.', 'starter-live' ) );
 		}
 
-		update_term_meta( $term->term_id, $key, sanitize_text_field( (string) ( $change['value'] ?? '' ) ) );
+		update_term_meta( $term->term_id, $key, wp_slash( sanitize_text_field( (string) ( $change['value'] ?? '' ) ) ) );
 
 		return true;
 	}
@@ -396,7 +396,7 @@ class Starter_Live_Saver {
 			return new WP_Error( 'starter_live_key', __( 'Campo non modificabile.', 'starter-live' ) );
 		}
 
-		update_post_meta( $post_id, $key, $value );
+		update_post_meta( $post_id, $key, wp_slash( $value ) );
 
 		return true;
 	}

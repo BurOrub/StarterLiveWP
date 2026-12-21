@@ -49,7 +49,8 @@ return array(
 <p>No. Per chi può modificare la pagina non viene mai messa in cache; i visitatori vedono la versione normale.</p>
 <h4>Posso annullare una modifica salvata?</h4>
 <p>Per i blocchi e i testi della pagina sì, dalle revisioni nel pannello, come per le modifiche fatte nell\'editor. I campi delle schede (prezzo, superficie…) non hanno revisioni.</p>',
-		'changelog'    => '<h4>0.2.6</h4><ul><li>Finestra dei dettagli completa, in italiano e in inglese: descrizione, installazione, domande frequenti e novità.</li></ul>
+		'changelog'    => '<h4>0.2.7</h4><ul><li>Le barre rovesciate (\\) nei testi non si perdono più al salvataggio.</li></ul>
+<h4>0.2.6</h4><ul><li>Finestra dei dettagli completa, in italiano e in inglese: descrizione, installazione, domande frequenti e novità.</li></ul>
 <h4>0.2.5</h4><ul><li>Nuovo nome Orub Live, con icona e banner.</li></ul>
 <h4>0.2.4</h4><ul><li>"Verifica di nuovo" trova subito la versione nuova.</li></ul>
 <h4>0.2.3</h4><ul><li>Icone nei blocchi; lo stesso testo in più punti si aggiorna insieme.</li></ul>
@@ -96,7 +97,8 @@ return array(
 <p>No. For users who can edit, the page is never cached; visitors see the normal version.</p>
 <h4>Can I undo a saved change?</h4>
 <p>For blocks and page texts yes, from the revisions in the admin, as for changes made in the editor. Record fields (price, surface…) have no revisions.</p>',
-		'changelog'    => '<h4>0.2.6</h4><ul><li>Complete details window, in Italian and English: description, installation, FAQ and changes.</li></ul>
+		'changelog'    => '<h4>0.2.7</h4><ul><li>Backslashes (\\) in texts are no longer lost when saving.</li></ul>
+<h4>0.2.6</h4><ul><li>Complete details window, in Italian and English: description, installation, FAQ and changes.</li></ul>
 <h4>0.2.5</h4><ul><li>New name Orub Live, with icon and banner.</li></ul>
 <h4>0.2.4</h4><ul><li>"Check again" finds the new version right away.</li></ul>
 <h4>0.2.3</h4><ul><li>Icons in blocks; the same text in several places is updated together.</li></ul>
