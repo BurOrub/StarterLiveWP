@@ -966,7 +966,7 @@
 					fetch(cfg.iconsSvg + a.id, { credentials: 'same-origin', headers: { 'X-WP-Nonce': cfg.nonce } })
 						.then(function (r) { return r.json(); })
 						.then(function (d) {
-							if (!d || !d.name) { showToast((d && d.message) || 'SVG non valido', true); return; }
+							if (!d || !d.name) { showToast((d && d.message) || T.svgInvalid, true); return; }
 							iconLib.icons[d.name] = d.inner;
 							iconLib.svgs = iconLib.svgs || {};
 							iconLib.svgs[d.name] = { vb: d.vb, paint: d.paint };

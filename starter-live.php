@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Orub Live
  * Description: Modifica testi, immagini, video e link direttamente dal frontend.
- * Version: 0.2.7
+ * Version: 0.2.8
  * Plugin URI: https://github.com/BurOrub/StarterLiveWP
  * Requires at least: 6.4
  * Requires PHP: 7.4
@@ -16,10 +16,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STARTER_LIVE_VERSION', '0.2.7' );
+define( 'STARTER_LIVE_VERSION', '0.2.8' );
 define( 'STARTER_LIVE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'STARTER_LIVE_URL', plugin_dir_url( __FILE__ ) );
 
+require_once STARTER_LIVE_DIR . 'includes/i18n.php';
 require_once STARTER_LIVE_DIR . 'includes/class-registry.php';
 require_once STARTER_LIVE_DIR . 'includes/class-annotator.php';
 require_once STARTER_LIVE_DIR . 'includes/class-frontend.php';

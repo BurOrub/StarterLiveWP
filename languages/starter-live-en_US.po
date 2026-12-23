@@ -1,0 +1,421 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: starter-live\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: starter-live\n"
+
+#: includes/class-annotator.php:104
+msgid "Pulsante"
+msgstr "Button"
+
+#: includes/class-annotator.php:128
+#: includes/class-annotator.php:208
+msgid "Immagine"
+msgstr "Image"
+
+#: includes/class-annotator.php:169
+msgid "Immagine di sfondo"
+msgstr "Background image"
+
+#: includes/class-annotator.php:169
+msgid "Video di sfondo"
+msgstr "Background video"
+
+#: includes/class-annotator.php:186
+#: includes/class-annotator.php:208
+msgid "Video"
+msgstr "Video"
+
+#: includes/class-annotator.php:39
+msgid "Paragrafo"
+msgstr "Paragraph"
+
+#: includes/class-annotator.php:40
+msgid "Titolo"
+msgstr "Heading"
+
+#: includes/class-annotator.php:41
+msgid "Voce elenco"
+msgstr "List item"
+
+#: includes/class-annotator.php:88
+msgid "Elenco"
+msgstr "List"
+
+#: includes/class-frontend.php:324
+#: includes/class-frontend.php:489
+msgid "Modifica contenuti"
+msgstr "Edit content"
+
+#: includes/class-frontend.php:325
+msgid "Salva e chiudi"
+msgstr "Save and close"
+
+#: includes/class-frontend.php:326
+msgid "Chiudi"
+msgstr "Close"
+
+#: includes/class-frontend.php:327
+msgid "Annulla"
+msgstr "Cancel"
+
+#: includes/class-frontend.php:328
+msgid "Applica"
+msgstr "Apply"
+
+#: includes/class-frontend.php:329
+msgid "SVG non valido"
+msgstr "Invalid SVG"
+
+#: includes/class-frontend.php:330
+msgid "Ripristina"
+msgstr "Restore"
+
+#: includes/class-frontend.php:331
+msgid "modifiche"
+msgstr "changes"
+
+#: includes/class-frontend.php:332
+msgid "modifica"
+msgstr "change"
+
+#: includes/class-frontend.php:333
+msgid "Nessuna modifica"
+msgstr "No changes"
+
+#: includes/class-frontend.php:334
+msgid "Salvataggio…"
+msgstr "Saving…"
+
+#: includes/class-frontend.php:335
+msgid "Modifiche salvate"
+msgstr "Changes saved"
+
+#: includes/class-frontend.php:336
+msgid "Non è stato possibile salvare:"
+msgstr "Could not save:"
+
+#: includes/class-frontend.php:337
+msgid "Scartare tutte le modifiche non salvate?"
+msgstr "Discard all unsaved changes?"
+
+#: includes/class-frontend.php:338
+msgid "Le modifiche vengono salvate quando premi «Salva e chiudi»."
+msgstr "Changes are saved when you press “Save and close”."
+
+#: includes/class-frontend.php:339
+msgid "Sostituisci immagine"
+msgstr "Replace image"
+
+#: includes/class-frontend.php:340
+msgid "Sostituisci file"
+msgstr "Replace file"
+
+#: includes/class-frontend.php:341
+msgid "Scegli dalla libreria"
+msgstr "Choose from the library"
+
+#: includes/class-frontend.php:342
+msgid "Usa questo"
+msgstr "Use this"
+
+#: includes/class-frontend.php:343
+msgid "Testo"
+msgstr "Text"
+
+#: includes/class-frontend.php:344
+msgid "Indirizzo (URL)"
+msgstr "Address (URL)"
+
+#: includes/class-frontend.php:345
+msgid "Icona a destra del testo"
+msgstr "Icon to the right of the text"
+
+#: includes/class-frontend.php:346
+msgid "Scegli o cambia"
+msgstr "Choose or change"
+
+#: includes/class-frontend.php:347
+msgid "Apri in una nuova scheda"
+msgstr "Open in a new tab"
+
+#: includes/class-frontend.php:348
+msgid "Indirizzo del link"
+msgstr "Link address"
+
+#: includes/class-frontend.php:349
+msgid "Grassetto"
+msgstr "Bold"
+
+#: includes/class-frontend.php:350
+msgid "Sottolineato"
+msgstr "Underline"
+
+#: includes/class-frontend.php:351
+msgid "Corsivo"
+msgstr "Italic"
+
+#: includes/class-frontend.php:352
+msgid "Link"
+msgstr "Link"
+
+#: includes/class-frontend.php:353
+msgid "Rimuovi"
+msgstr "Remove"
+
+#: includes/class-frontend.php:354
+msgid "Sposta prima"
+msgstr "Move before"
+
+#: includes/class-frontend.php:355
+msgid "Sposta dopo"
+msgstr "Move after"
+
+#: includes/class-frontend.php:356
+msgid "Aggiungi foto"
+msgstr "Add photos"
+
+#: includes/class-frontend.php:357
+msgid "Massimo %d foto raggiunto"
+msgstr "Maximum of %d photos reached"
+
+#: includes/class-frontend.php:358
+msgid "Massimo %d foto. L'anteprima si vede dopo «Salva e chiudi»."
+msgstr "Maximum %d photos. The preview shows after “Save and close”."
+
+#: includes/class-frontend.php:359
+msgid "Servono almeno %d foto."
+msgstr "At least %d photos are needed."
+
+#: includes/class-frontend.php:360
+msgid "Copertina (mostrata mentre il video carica)"
+msgstr "Cover (shown while the video loads)"
+
+#: includes/class-frontend.php:361
+msgid "Sostituisci copertina"
+msgstr "Replace cover"
+
+#: includes/class-frontend.php:362
+msgid "Cerca un'icona (es. casa, telefono, instagram…)"
+msgstr "Search for an icon (e.g. home, phone, instagram…)"
+
+#: includes/class-frontend.php:363
+msgid "Tutte"
+msgstr "All"
+
+#: includes/class-frontend.php:364
+msgid "Icone"
+msgstr "Icons"
+
+#: includes/class-frontend.php:365
+msgid "Loghi / social"
+msgstr "Logos / social"
+
+#: includes/class-frontend.php:366
+msgid "I miei SVG"
+msgstr "My SVGs"
+
+#: includes/class-frontend.php:367
+msgid "Carica SVG"
+msgstr "Upload SVG"
+
+#: includes/class-frontend.php:368
+msgid "Carica o scegli un SVG"
+msgstr "Upload or choose an SVG"
+
+#: includes/class-frontend.php:369
+msgid "Usa questo SVG"
+msgstr "Use this SVG"
+
+#: includes/class-frontend.php:370
+msgid "Nessuna icona"
+msgstr "No icon"
+
+#: includes/class-frontend.php:371
+msgid "Nessuna icona trovata."
+msgstr "No icons found."
+
+#: includes/class-frontend.php:372
+msgid "Caricamento icone…"
+msgstr "Loading icons…"
+
+#: includes/class-frontend.php:373
+msgid "icone"
+msgstr "icons"
+
+#: includes/class-frontend.php:374
+msgid "Puoi avere al massimo %d foto: ho aggiunto solo quelle che ci stanno."
+msgstr "You can have at most %d photos: only the ones that fit were added."
+
+#: includes/class-frontend.php:375
+msgid "Questa pagina è stata modificata da qualcun altro mentre la modificavi. Ricarica la pagina e rifai le modifiche."
+msgstr "Someone else changed this page while you were editing it. Reload the page and make your changes again."
+
+#: includes/class-frontend.php:376
+msgid "Invio = nuova voce. Per toglierne una cancellane il testo e premi Backspace."
+msgstr "Enter = new item. To remove one, delete its text and press Backspace."
+
+#: includes/class-frontend.php:377
+#: includes/class-saver.php:698
+msgid "L'elenco deve avere almeno una voce."
+msgstr "The list must have at least one item."
+
+#: includes/class-frontend.php:378
+#: includes/class-annotator.php:146
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/class-frontend.php:379
+msgid "Per esempio [contact-form-7 id=\"…\" title=\"…\"]. Lascia vuoto per togliere il modulo."
+msgstr "For example [contact-form-7 id=\"…\" title=\"…\"]. Leave empty to remove the form."
+
+#: includes/class-frontend.php:380
+msgid "Scegli un modulo di contatto…"
+msgstr "Choose a contact form…"
+
+#: includes/class-frontend.php:381
+msgid "Anteprima in caricamento…"
+msgstr "Loading preview…"
+
+#: includes/class-frontend.php:382
+msgid "Testo alternativo (per chi non vede l'immagine e per Google)"
+msgstr "Alternative text (for people who cannot see the image, and for Google)"
+
+#: includes/class-frontend.php:383
+msgid "Indirizzo"
+msgstr "Address"
+
+#: includes/class-frontend.php:384
+msgid "Non hai il permesso di caricare file."
+msgstr "You are not allowed to upload files."
+
+#: includes/class-frontend.php:413
+msgid "Immagine in evidenza"
+msgstr "Featured image"
+
+#: includes/class-saver.php:129
+#: includes/class-saver.php:352
+msgid "Non puoi modificare questa pagina."
+msgstr "You cannot edit this page."
+
+#: includes/class-saver.php:184
+msgid "Non puoi modificare il contenuto %d."
+msgstr "You cannot edit content %d."
+
+#: includes/class-saver.php:244
+msgid "Non puoi modificare questa scheda."
+msgstr "You cannot edit this record."
+
+#: includes/class-saver.php:248
+msgid "Questo campo non si può modificare dal frontend."
+msgstr "This field cannot be edited from the front end."
+
+#: includes/class-saver.php:279
+msgid "Non puoi modificare questo prodotto."
+msgstr "You cannot edit this product."
+
+#: includes/class-saver.php:287
+msgid "Il prodotto deve avere almeno un'immagine."
+msgstr "The product must have at least one image."
+
+#: includes/class-saver.php:315
+msgid "Non puoi modificare questo elemento."
+msgstr "You cannot edit this item."
+
+#: includes/class-saver.php:325
+msgid "Il nome non può essere vuoto."
+msgstr "The name cannot be empty."
+
+#: includes/class-saver.php:332
+#: includes/class-saver.php:341
+#: includes/class-saver.php:379
+msgid "Campo non modificabile."
+msgstr "Field cannot be edited."
+
+#: includes/class-saver.php:363
+msgid "Questa pagina ha già un testo: modificalo direttamente."
+msgstr "This page already has a text: edit it directly."
+
+#: includes/class-saver.php:383
+msgid "Questo testo è fatto con dei blocchi: modifica direttamente i blocchi."
+msgstr "This text is made of blocks: edit the blocks directly."
+
+#: includes/class-saver.php:409
+#: includes/class-saver.php:436
+msgid "Il contenuto è cambiato dopo aver aperto la pagina: ricarica e riprova."
+msgstr "The content changed after you opened the page: reload and try again."
+
+#: includes/class-saver.php:517
+#: includes/class-saver.php:537
+msgid "Scelta non valida per «%s»."
+msgstr "Invalid choice for “%s”."
+
+#: includes/class-saver.php:552
+msgid "Valore non valido per «%s»: serve un numero."
+msgstr "Invalid value for “%s”: a number is needed."
+
+#: includes/class-saver.php:558
+msgid "Valore fuori dai limiti per «%s»."
+msgstr "Value out of range for “%s”."
+
+#: includes/class-saver.php:592
+msgid "Formato non ammesso per «%1$s»: usa %2$s."
+msgstr "Format not allowed for “%1$s”: use %2$s."
+
+#: includes/class-saver.php:602
+msgid "Scegli un'icona per «%s»."
+msgstr "Choose an icon for “%s”."
+
+#: includes/class-saver.php:605
+msgid "Icona non valida."
+msgstr "Invalid icon."
+
+#: includes/class-saver.php:615
+msgid "Numero di foto non valido per «%s»."
+msgstr "Invalid number of photos for “%s”."
+
+#: includes/class-saver.php:65
+msgid "Shortcode non valido: scrivi uno shortcode solo, tra parentesi quadre, per esempio [contact-form-7 id=\"…\"]."
+msgstr "Invalid shortcode: write a single shortcode, in square brackets, for example [contact-form-7 id=\"…\"]."
+
+#: includes/class-saver.php:75
+msgid "Nessuna modifica da salvare."
+msgstr "No changes to save."
+
+#: includes/class-saver.php:799
+#: includes/class-saver.php:930
+msgid "File non valido."
+msgstr "Invalid file."
+
+#: includes/class-saver.php:92
+msgid "«%s» è stata modificata da qualcun altro mentre la modificavi: ricarica la pagina e rifai le modifiche."
+msgstr "“%s” was changed by someone else while you were editing it: reload the page and make your changes again."
+
+#: includes/class-updater.php:266
+msgid "Impossibile preparare la cartella del plugin aggiornato."
+msgstr "Could not prepare the folder of the updated plugin."
+
+#: includes/class-woocommerce.php:117
+msgid "Immagini del prodotto"
+msgstr "Product images"
+
+#: includes/class-woocommerce.php:118
+msgid "La prima è l'immagine principale; le altre compaiono nella galleria."
+msgstr "The first one is the main image; the others appear in the gallery."
+
+#: includes/class-woocommerce.php:43
+#: includes/class-woocommerce.php:54
+msgid "Descrizione breve"
+msgstr "Short description"
+
+#: includes/class-woocommerce.php:56
+msgid "Aggiungi una descrizione breve (facoltativa)"
+msgstr "Add a short description (optional)"
+
+#: includes/class-woocommerce.php:80
+msgid "Descrizione"
+msgstr "Description"

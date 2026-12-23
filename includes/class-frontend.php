@@ -326,6 +326,7 @@ class Starter_Live_Frontend {
 				'close'       => __( 'Chiudi', 'starter-live' ),
 				'cancel'      => __( 'Annulla', 'starter-live' ),
 				'apply'       => __( 'Applica', 'starter-live' ),
+				'svgInvalid'  => __( 'SVG non valido', 'starter-live' ),
 				'revert'      => __( 'Ripristina', 'starter-live' ),
 				'changes'     => __( 'modifiche', 'starter-live' ),
 				'change'      => __( 'modifica', 'starter-live' ),
